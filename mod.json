@@ -1,0 +1,22 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "custom.keep-icon-colors",
+	"name": "Keep Icon Colors",
+	"version": "v1.0.0",
+	"developer": "Custom",
+	"description": "Stops player colors from tinting chosen cube icons, so custom textures keep their own colors.",
+	"settings": {
+		"protected-cubes": {
+			"type": "string",
+			"name": "Protected cube IDs",
+			"description": "Cube icon numbers that should never be recolored, separated by commas. <cy>2</c> means player_02, <cy>4</c> means player_04.",
+			"default": "2, 4"
+		}
+	}
+}
